@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="d264ee9b-18df-3ce5-210a-9a2bf4e18e98">
+ <Files>
+  <File path="wooden_planks_set_c_displ.dds"/>
+  <File path="wooden_planks_set_c_displ.dds.1"/>
+  <File path="wooden_planks_set_c_displ.dds.2"/>
+  <File path="wooden_planks_set_c_displ.dds.3"/>
+  <File path="wooden_planks_set_c_displ.dds.4"/>
+  <File path="wooden_planks_set_c_displ.dds.5"/>
+  <File path="wooden_planks_set_c_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="ef0c0808-e04f-0889-ccfb-45374ff60e2f">
+ <Files>
+  <File path="foam_tiled2_spec.dds"/>
+  <File path="foam_tiled2_spec.dds.1"/>
+  <File path="foam_tiled2_spec.dds.2"/>
+  <File path="foam_tiled2_spec.dds.3"/>
+  <File path="foam_tiled2_spec.dds.4"/>
+  <File path="foam_tiled2_spec.dds.5"/>
+  <File path="foam_tiled2_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

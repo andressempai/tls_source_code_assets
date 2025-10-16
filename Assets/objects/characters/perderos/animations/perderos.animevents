@@ -1,0 +1,21 @@
+<anim_event_list>
+	<animation name="objects/characters/perderos/animations/perderos_attack_right_arm.caf">
+		<event name="audio_trigger" time="0.40279406" endTime="0.44" parameter="perderos_melee_attack" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="melee" time="0.47235289" endTime="0.47235289" parameter="" bone="r_wrist" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="end_melee" time="0.89235288" endTime="0.89235288" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/perderos/animations/perderos_attack_powerfull_lwd.caf">
+		<event name="audio_trigger" time="0.34759259" endTime="0.34759259" parameter="perderos_melee_attack" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="melee" time="0.40537035" endTime="0.40537035" parameter="" bone="r_wrist" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="end_melee" time="0.84235288" endTime="0.84235288" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/perderos/animations/perderos_attack_powerfull_rwd.caf">
+		<event name="audio_trigger" time="0.35805556" endTime="0.35805556" parameter="perderos_melee_attack" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="melee" time="0.40222219" endTime="0.40222219" parameter="" bone="r_wrist" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="end_melee" time="0.84235288" endTime="0.84235288" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/perderos/animations/perderos_hit_reaction_fwd.caf">
+		<event name="audio_trigger" time="0.0080303019" endTime="0.235" parameter="perderos_injured" bone="neck" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="end_hit_reaction" time="0.99999988" endTime="1" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+</anim_event_list>

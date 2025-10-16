@@ -1,0 +1,15 @@
+<AudioSystemData name="jump" version="5" triggers="1">
+	<ImplData events="1"/>
+	<Triggers>
+		<Trigger name="male_player_jump" path="male_player">
+			<Event name="male_player_jump.ogg" path="jump/male_player" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+	</Triggers>
+	<EditorData>
+		<Library/>
+		<Folders>
+			<Folder name="male_player"/>
+		</Folders>
+		<Controls/>
+	</EditorData>
+</AudioSystemData>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="f2019e4b-535a-5f1c-82e4-895c134d370c">
+ <Files>
+  <File path="stone_dmap.dds"/>
+  <File path="stone_dmap.dds.1"/>
+  <File path="stone_dmap.dds.2"/>
+  <File path="stone_dmap.dds.3"/>
+  <File path="stone_dmap.dds.4"/>
+  <File path="stone_dmap.dds.5"/>
+  <File path="stone_dmap.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

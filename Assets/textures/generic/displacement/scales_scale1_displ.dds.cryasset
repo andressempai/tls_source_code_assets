@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="99b7811c-c4dc-774d-afa2-a4cb6e13beb3">
+ <Files>
+  <File path="scales_scale1_displ.dds"/>
+  <File path="scales_scale1_displ.dds.1"/>
+  <File path="scales_scale1_displ.dds.2"/>
+  <File path="scales_scale1_displ.dds.3"/>
+  <File path="scales_scale1_displ.dds.4"/>
+  <File path="scales_scale1_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

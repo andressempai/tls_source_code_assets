@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="4ff57de0-fedd-6332-0808-4cfa2ea2f608">
+ <Files>
+  <File path="reflect2_ddn.dds"/>
+  <File path="reflect2_ddn.dds.1"/>
+  <File path="reflect2_ddn.dds.2"/>
+  <File path="reflect2_ddn.dds.3"/>
+  <File path="reflect2_ddn.dds.4"/>
+  <File path="reflect2_ddn.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

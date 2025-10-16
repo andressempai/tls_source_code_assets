@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="0b2989fe-a203-6487-dbb8-326e727589f5">
+ <Files>
+  <File path="copper_spec.dds"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

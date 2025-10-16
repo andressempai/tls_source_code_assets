@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="626f214a-8f0d-a698-6fe7-dcca2c8c160b">
+ <Files>
+  <File path="wood_scots_pine_a_mask.dds"/>
+  <File path="wood_scots_pine_a_mask.dds.1"/>
+  <File path="wood_scots_pine_a_mask.dds.2"/>
+  <File path="wood_scots_pine_a_mask.dds.3"/>
+  <File path="wood_scots_pine_a_mask.dds.4"/>
+  <File path="wood_scots_pine_a_mask.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

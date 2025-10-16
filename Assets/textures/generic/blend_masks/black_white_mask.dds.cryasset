@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="bb24dea3-b5f4-2b2e-69ff-f977512ff0d4">
+ <Files>
+  <File path="black_white_mask.dds"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="d0ab0612-333e-a5b1-d929-3fec49d550e2">
+ <Files>
+  <File path="treadplate_detail.dds"/>
+  <File path="treadplate_detail.dds.1"/>
+  <File path="treadplate_detail.dds.2"/>
+  <File path="treadplate_detail.dds.3"/>
+  <File path="treadplate_detail.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

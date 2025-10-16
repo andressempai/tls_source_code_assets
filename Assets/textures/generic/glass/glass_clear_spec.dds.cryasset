@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="5fc3f80f-fc16-1746-129f-2c20b544881a">
+ <Files>
+  <File path="glass_clear_spec.dds"/>
+  <File path="glass_clear_spec.dds.1"/>
+  <File path="glass_clear_spec.dds.2"/>
+  <File path="glass_clear_spec.dds.3"/>
+  <File path="glass_clear_spec.dds.4"/>
+  <File path="glass_clear_spec.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

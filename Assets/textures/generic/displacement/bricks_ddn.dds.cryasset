@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="ad180f88-05a5-9702-dcd0-99e5d2523c3d">
+ <Files>
+  <File path="bricks_ddn.dds"/>
+  <File path="bricks_ddn.dds.1"/>
+  <File path="bricks_ddn.dds.2"/>
+  <File path="bricks_ddn.dds.3"/>
+  <File path="bricks_ddn.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="67f4c2e2-ef25-c3af-7e71-134469e0dc0f">
+ <Files>
+  <File path="scratched_metal_sheet_diff.dds"/>
+  <File path="scratched_metal_sheet_diff.dds.1"/>
+  <File path="scratched_metal_sheet_diff.dds.2"/>
+  <File path="scratched_metal_sheet_diff.dds.3"/>
+  <File path="scratched_metal_sheet_diff.dds.4"/>
+  <File path="scratched_metal_sheet_diff.dds.5"/>
+  <File path="scratched_metal_sheet_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

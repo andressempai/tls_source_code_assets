@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="8dd3a774-aa16-e8af-bcc4-52ef4e41026e">
+ <Files>
+  <File path="black_white_horiz_mask.dds"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

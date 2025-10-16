@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="b282316d-a1d1-35f6-e6b0-a3625efda520">
+	<Files>
+		<File path="demonic_symbol_albedo.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">1024</Detail>
+		<Detail name="height">1024</Detail>
+		<Detail name="mipCount">9</Detail>
+	</Details>
+</AssetMetadata>

@@ -1,0 +1,6 @@
+<download name="village" type="Map">
+ <index src="filelist.xml" dest="filelist.xml"/>
+ <files>
+  <file src="level.pak" dest="level.pak" size="3047700" md5="0a071a88158b4688c1e722094b336af5"/>
+ </files>
+</download>

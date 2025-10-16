@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="2c12def5-efb9-50f8-05ce-12300d0e6c94">
+ <Files>
+  <File path="wood_trunk_oak_tree_b_diff.dds"/>
+  <File path="wood_trunk_oak_tree_b_diff.dds.1"/>
+  <File path="wood_trunk_oak_tree_b_diff.dds.2"/>
+  <File path="wood_trunk_oak_tree_b_diff.dds.3"/>
+  <File path="wood_trunk_oak_tree_b_diff.dds.4"/>
+  <File path="wood_trunk_oak_tree_b_diff.dds.5"/>
+  <File path="wood_trunk_oak_tree_b_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

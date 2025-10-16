@@ -1,0 +1,17 @@
+<AssetMetadata version="0" type="Texture" guid="ded570e9-7e24-3c5a-f9a3-8b89080c85ca">
+ <Files>
+  <File path="smooth_concrete_c_diff.dds"/>
+  <File path="smooth_concrete_c_diff.dds.1"/>
+  <File path="smooth_concrete_c_diff.dds.2"/>
+  <File path="smooth_concrete_c_diff.dds.3"/>
+  <File path="smooth_concrete_c_diff.dds.4"/>
+  <File path="smooth_concrete_c_diff.dds.5"/>
+  <File path="smooth_concrete_c_diff.dds.6"/>
+  <File path="smooth_concrete_c_diff.dds.7"/>
+ </Files>
+ <Details>
+  <Detail name="width">2048</Detail>
+  <Detail name="height">2048</Detail>
+  <Detail name="mipCount">10</Detail>
+ </Details>
+</AssetMetadata>

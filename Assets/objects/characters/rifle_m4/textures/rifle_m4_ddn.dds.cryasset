@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="07db3df7-3218-b52b-7723-97453fdbceb3">
+	<Files>
+		<File path="rifle_m4_ddn.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">2048</Detail>
+		<Detail name="mipCount">10</Detail>
+	</Details>
+</AssetMetadata>

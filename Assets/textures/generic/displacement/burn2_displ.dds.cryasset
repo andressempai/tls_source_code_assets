@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="4e04a478-7d88-b36a-9597-e7c3d3b81d69">
+ <Files>
+  <File path="burn2_displ.dds"/>
+  <File path="burn2_displ.dds.1"/>
+  <File path="burn2_displ.dds.2"/>
+  <File path="burn2_displ.dds.3"/>
+  <File path="burn2_displ.dds.4"/>
+  <File path="burn2_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

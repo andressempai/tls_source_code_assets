@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="3653e951-dfe8-7b33-ba52-826a0c4d2867">
+ <Files>
+  <File path="exterior_metal_panel_diff.dds"/>
+  <File path="exterior_metal_panel_diff.dds.1"/>
+  <File path="exterior_metal_panel_diff.dds.2"/>
+  <File path="exterior_metal_panel_diff.dds.3"/>
+  <File path="exterior_metal_panel_diff.dds.4"/>
+  <File path="exterior_metal_panel_diff.dds.5"/>
+  <File path="exterior_metal_panel_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

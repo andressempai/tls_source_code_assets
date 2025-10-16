@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="685d7eea-9fa2-590f-6447-f7cb97399128">
+	<Files>
+		<File path="double_barrel_shotgun_albedo.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">2048</Detail>
+		<Detail name="mipCount">10</Detail>
+	</Details>
+</AssetMetadata>

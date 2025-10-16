@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="7595584e-7908-3bcf-7012-54901cbb2716">
+ <Files>
+  <File path="burned_ash_tile_diff.dds"/>
+  <File path="burned_ash_tile_diff.dds.1"/>
+  <File path="burned_ash_tile_diff.dds.2"/>
+  <File path="burned_ash_tile_diff.dds.3"/>
+  <File path="burned_ash_tile_diff.dds.4"/>
+  <File path="burned_ash_tile_diff.dds.5"/>
+  <File path="burned_ash_tile_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

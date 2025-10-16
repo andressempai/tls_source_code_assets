@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="d60c30b7-51ae-cc7c-cfef-3297ded3fdb6">
+ <Files>
+  <File path="mud_c_displ.dds"/>
+  <File path="mud_c_displ.dds.1"/>
+  <File path="mud_c_displ.dds.2"/>
+  <File path="mud_c_displ.dds.3"/>
+  <File path="mud_c_displ.dds.4"/>
+  <File path="mud_c_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

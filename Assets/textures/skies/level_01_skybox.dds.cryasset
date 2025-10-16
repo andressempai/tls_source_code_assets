@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="61ad13ac-130f-7d8f-a44c-03c13800f207">
+	<Files>
+		<File path="level_01_skybox.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">1024</Detail>
+		<Detail name="mipCount">9</Detail>
+	</Details>
+</AssetMetadata>

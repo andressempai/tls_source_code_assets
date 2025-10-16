@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="4eeb2830-ebb7-ba95-4462-337c345f0758">
+ <Files>
+  <File path="metalbar_diff.dds"/>
+  <File path="metalbar_diff.dds.1"/>
+  <File path="metalbar_diff.dds.2"/>
+  <File path="metalbar_diff.dds.3"/>
+  <File path="metalbar_diff.dds.4"/>
+  <File path="metalbar_diff.dds.5"/>
+  <File path="metalbar_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">2048</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

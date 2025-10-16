@@ -1,0 +1,17 @@
+<AssetMetadata version="0" type="Texture" guid="1b0126a6-c443-0eac-9072-df4d74068cd8">
+ <Files>
+  <File path="plaster_rough_stones_diff.dds"/>
+  <File path="plaster_rough_stones_diff.dds.1"/>
+  <File path="plaster_rough_stones_diff.dds.2"/>
+  <File path="plaster_rough_stones_diff.dds.3"/>
+  <File path="plaster_rough_stones_diff.dds.4"/>
+  <File path="plaster_rough_stones_diff.dds.5"/>
+  <File path="plaster_rough_stones_diff.dds.6"/>
+  <File path="plaster_rough_stones_diff.dds.7"/>
+ </Files>
+ <Details>
+  <Detail name="width">2048</Detail>
+  <Detail name="height">2048</Detail>
+  <Detail name="mipCount">10</Detail>
+ </Details>
+</AssetMetadata>

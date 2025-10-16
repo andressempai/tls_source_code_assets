@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="8ef0ad51-22d1-b734-69ae-f45992ca3237">
+ <Files>
+  <File path="path_1_detail.dds"/>
+  <File path="path_1_detail.dds.1"/>
+  <File path="path_1_detail.dds.2"/>
+  <File path="path_1_detail.dds.3"/>
+  <File path="path_1_detail.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="155c4b58-362a-9272-3bea-e583a4f67994">
+ <Files>
+  <File path="bridge_metals_spec.dds"/>
+  <File path="bridge_metals_spec.dds.1"/>
+  <File path="bridge_metals_spec.dds.2"/>
+  <File path="bridge_metals_spec.dds.3"/>
+  <File path="bridge_metals_spec.dds.4"/>
+  <File path="bridge_metals_spec.dds.5"/>
+  <File path="bridge_metals_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

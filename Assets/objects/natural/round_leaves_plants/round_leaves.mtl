@@ -1,0 +1,11 @@
+<Material AlphaTest="0.5" Diffuse="0.7011019,0.7011019,0.7011019" Emissive="0,0,0" GenMask="2400801180" LayerAct="1" MatTemplate="" MtlFlags="524416" Name="round_leaves" Opacity="1" Shader="Vegetation" Shininess="133" Specular="0.021219011,0.021219011,0.021219011" StringGenMask="%BUMP_MAP%DETAIL_BENDING%DETAIL_MAPPING%LEAVES%TEMP_VEGETATION%VERTCOLORS" SurfaceType="mat_canopy">
+	<Textures>
+		<Texture File="./textures/leaves_a_diff.dds" Map="Diffuse" />
+		<Texture File="./textures/leaves_a_ddna.dds" Map="Bumpmap" />
+		<Texture File="./textures/plants_leaf_detail.dds" Map="Detail">
+			<TexMod TileU="8" TileV="8" />
+		</Texture>
+		<Texture File="./textures/leaves_a_opac.dds" Map="Opacity" />
+	</Textures>
+	<PublicParams BackDiffuseMultiplier="0.85000002" BackViewDep="0.75" BlendMaskTiling="1" BlendTerrainCol="0" BlendTerrainColDist="0.5" CapOpacityFalloff="1" DetailBumpScale="0.5" DetailDiffuseScale="0.75" DetailGlossScale="0.5" IndirectColor="0.25,0.25,0.25" TransmittanceColor="1,1,0.60000002" VertexAlphaBlendFactor="1" bendDetailBranchAmplitude="0.0099999998" bendDetailFrequency="0.5" bendDetailLeafAmplitude="0.029999999" />
+</Material>

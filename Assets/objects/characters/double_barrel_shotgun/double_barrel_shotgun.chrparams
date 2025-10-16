@@ -1,0 +1,9 @@
+<Params>
+	<AnimationList>
+		<Animation name="$AnimEventDatabase" path="objects/characters/double_barrel_shotgun/animations/double_barrel_shotgun.animevents"/>
+		<Animation name="#filepath" path="objects/characters/double_barrel_shotgun/animations"/>
+		<Animation name="*" path="*/*.caf"/>
+		<Animation name="*" path="*/*.bspace"/>
+		<Animation name="*" path="*/*.comb"/>
+	</AnimationList>
+</Params>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="1dc15c3a-3dff-4558-57d9-b7dddd6e9e40">
+ <Files>
+  <File path="trippy_displ.dds"/>
+  <File path="trippy_displ.dds.1"/>
+  <File path="trippy_displ.dds.2"/>
+  <File path="trippy_displ.dds.3"/>
+  <File path="trippy_displ.dds.4"/>
+  <File path="trippy_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

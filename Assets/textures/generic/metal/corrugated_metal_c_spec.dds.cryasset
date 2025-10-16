@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="eb9a4c16-c581-5ba1-a6d1-9708b3ce034a">
+ <Files>
+  <File path="corrugated_metal_c_spec.dds"/>
+  <File path="corrugated_metal_c_spec.dds.1"/>
+  <File path="corrugated_metal_c_spec.dds.2"/>
+  <File path="corrugated_metal_c_spec.dds.3"/>
+  <File path="corrugated_metal_c_spec.dds.4"/>
+  <File path="corrugated_metal_c_spec.dds.5"/>
+  <File path="corrugated_metal_c_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

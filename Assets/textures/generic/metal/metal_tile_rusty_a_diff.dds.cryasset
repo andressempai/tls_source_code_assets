@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="d1b73f70-87ed-8a76-e378-8d6e25796599">
+ <Files>
+  <File path="metal_tile_rusty_a_diff.dds"/>
+  <File path="metal_tile_rusty_a_diff.dds.1"/>
+  <File path="metal_tile_rusty_a_diff.dds.2"/>
+  <File path="metal_tile_rusty_a_diff.dds.3"/>
+  <File path="metal_tile_rusty_a_diff.dds.4"/>
+  <File path="metal_tile_rusty_a_diff.dds.5"/>
+  <File path="metal_tile_rusty_a_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

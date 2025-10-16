@@ -1,0 +1,14 @@
+<UIElements name="the_lone_survivor">
+	<UIElement name="reward_hud">
+		<GFx file="reward_hud.gfx" layer="1">
+			<Constraints>
+				<Align mode="fullscreen" valign="center" halign="center" width="1920" height="1080" scale="1"/>
+			</Constraints>
+		</GFx>
+		<functions>
+			<function name="print_reward_message" funcname="print_reward_message">
+				<param name="message" type="string" desc="Update Reward Message"/>
+			</function>
+		</functions>
+	</UIElement>
+</UIElements>

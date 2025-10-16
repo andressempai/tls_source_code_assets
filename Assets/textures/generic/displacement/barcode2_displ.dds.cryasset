@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="29a788d9-e34d-3467-3932-3b35f5f9e98a">
+ <Files>
+  <File path="barcode2_displ.dds"/>
+  <File path="barcode2_displ.dds.1"/>
+  <File path="barcode2_displ.dds.2"/>
+  <File path="barcode2_displ.dds.3"/>
+  <File path="barcode2_displ.dds.4"/>
+  <File path="barcode2_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

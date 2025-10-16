@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="17b092d1-d942-dc5b-2635-09a3cb31512a">
+ <Files>
+  <File path="industrial_windows_b_diff.dds"/>
+  <File path="industrial_windows_b_diff.dds.1"/>
+  <File path="industrial_windows_b_diff.dds.2"/>
+  <File path="industrial_windows_b_diff.dds.3"/>
+  <File path="industrial_windows_b_diff.dds.4"/>
+  <File path="industrial_windows_b_diff.dds.5"/>
+  <File path="industrial_windows_b_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

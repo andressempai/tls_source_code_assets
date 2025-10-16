@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="ab7a5660-54fd-1c67-0641-2f14c26963fe">
+ <Files>
+  <File path="metal_bronze_oxidized_mask.dds"/>
+  <File path="metal_bronze_oxidized_mask.dds.1"/>
+  <File path="metal_bronze_oxidized_mask.dds.2"/>
+  <File path="metal_bronze_oxidized_mask.dds.3"/>
+  <File path="metal_bronze_oxidized_mask.dds.4"/>
+  <File path="metal_bronze_oxidized_mask.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

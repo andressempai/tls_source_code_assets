@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="59cbce4f-c471-9002-1cec-66e9ccd0627f">
+ <Files>
+  <File path="glassblocks_spec.dds"/>
+  <File path="glassblocks_spec.dds.1"/>
+  <File path="glassblocks_spec.dds.2"/>
+  <File path="glassblocks_spec.dds.3"/>
+  <File path="glassblocks_spec.dds.4"/>
+  <File path="glassblocks_spec.dds.5"/>
+  <File path="glassblocks_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

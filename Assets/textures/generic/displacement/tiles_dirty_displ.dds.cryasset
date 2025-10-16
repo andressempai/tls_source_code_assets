@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="e6884c74-2004-2ae5-4b37-741ece6d15b9">
+ <Files>
+  <File path="tiles_dirty_displ.dds"/>
+  <File path="tiles_dirty_displ.dds.1"/>
+  <File path="tiles_dirty_displ.dds.2"/>
+  <File path="tiles_dirty_displ.dds.3"/>
+  <File path="tiles_dirty_displ.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

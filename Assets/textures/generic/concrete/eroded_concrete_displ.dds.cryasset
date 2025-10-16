@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="69826694-927b-09ee-f4d5-ed64b75627c8">
+ <Files>
+  <File path="eroded_concrete_displ.dds"/>
+  <File path="eroded_concrete_displ.dds.1"/>
+  <File path="eroded_concrete_displ.dds.2"/>
+  <File path="eroded_concrete_displ.dds.3"/>
+  <File path="eroded_concrete_displ.dds.4"/>
+  <File path="eroded_concrete_displ.dds.5"/>
+  <File path="eroded_concrete_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

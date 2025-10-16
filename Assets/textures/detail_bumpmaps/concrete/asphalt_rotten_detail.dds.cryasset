@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="f2e934a2-d59e-20a7-7ee2-07aef628c8af">
+ <Files>
+  <File path="asphalt_rotten_detail.dds"/>
+  <File path="asphalt_rotten_detail.dds.1"/>
+  <File path="asphalt_rotten_detail.dds.2"/>
+  <File path="asphalt_rotten_detail.dds.3"/>
+  <File path="asphalt_rotten_detail.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

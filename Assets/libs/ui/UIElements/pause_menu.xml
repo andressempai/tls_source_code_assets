@@ -1,0 +1,16 @@
+<UIElements name="the_lone_survivor">
+	<UIElement name="pause_menu" mouseevents="1" cursor="1">
+		<GFx file="pause_menu.gfx" layer="1">
+			<Constraints>
+				<Align mode="fullscreen" valign="center" halign="center" width="1920" height="1080" scale="1"/>
+			</Constraints>
+		</GFx>
+		
+		<events>
+			<event name="OnResumeGame" fscommand="ResumeGame" desc="Resume the Current Game"/>
+			<event name="OnConfigurateGame" fscommand="ConfigurateGame" desc="Open the Configuration Menu"/>
+			<event name="OnReturnMainMenu" fscommand="ReturnMainMenu" desc="Allow User return to Main Menu"/>
+			<event name="OnQuitGame" fscommand="QuitGame" desc="Allow User to Quit Game"/>
+		</events>
+	</UIElement>
+</UIElements>

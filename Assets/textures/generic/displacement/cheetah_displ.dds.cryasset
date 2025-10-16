@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="4f3147ae-ebe0-af0a-cbfc-4073f5324d99">
+ <Files>
+  <File path="cheetah_displ.dds"/>
+  <File path="cheetah_displ.dds.1"/>
+  <File path="cheetah_displ.dds.2"/>
+  <File path="cheetah_displ.dds.3"/>
+  <File path="cheetah_displ.dds.4"/>
+  <File path="cheetah_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

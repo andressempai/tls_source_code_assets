@@ -1,0 +1,49 @@
+<anim_event_list>
+
+	<animation name="objects/characters/male_arms/animations/double_barrel_shotgun_walk.caf">
+		<event name="footstep" time="0.21749999" endTime="0.21749999" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="footstep" time="0.76468748" endTime="0.76468748" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/pistol_walk.caf">
+		<event name="footstep" time="0.26576921" endTime="0.26576921" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="footstep" time="0.75141025" endTime="0.75141025" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/rifle_m4_walk.caf">
+		<event name="footstep" time="0.27816665" endTime="0.27816665" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="footstep" time="0.74250001" endTime="0.74250001" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/western_shotgun_walk.caf">
+		<event name="footstep" time="0.3501724" endTime="0.3501724" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="footstep" time="0.92603439" endTime="0.92603439" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+ 
+	<animation name="objects/characters/male_arms/animations/double_barrel_shotgun_lower.caf">
+		<event name="audio_trigger" time="0.15977272" endTime="0.15977272" parameter="double_barrel_shotgun_deselect" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="finish_weapon_lower" time="0.92795449" endTime="0.92795449" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/pistol_lower.caf">
+		<event name="audio_trigger" time="0.21499999" endTime="0.21499999" parameter="pistol_deselect" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="finish_weapon_lower" time="0.91217381" endTime="0.91217381" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/rifle_m4_lower.caf">
+		<event name="audio_trigger" time="0.389" endTime="0.389" parameter="rifle_m4_deselect" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="finish_weapon_lower" time="0.90500003" endTime="0.90500003" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/western_shotgun_lower.caf">
+		<event name="audio_trigger" time="0.23964284" endTime="0.23964284" parameter="shotgun_deselect" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="finish_weapon_lower" time="0.82071418" endTime="0.86136359" parameter="" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	
+	<animation name="objects/characters/male_arms/animations/double_barrel_shotgun_raise.caf">
+		<event name="audio_trigger" time="0.18192306" endTime="0.18192306" parameter="double_barrel_shotgun_select" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/pistol_raise.caf">
+		<event name="audio_trigger" time="0.17434782" endTime="0.17434782" parameter="pistol_select" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/rifle_m4_raise.caf">
+		<event name="audio_trigger" time="0.45949998" endTime="0.45949998" parameter="rifle_m4_select" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+	<animation name="objects/characters/male_arms/animations/western_shotgun_raise.caf">
+		<event name="audio_trigger" time="0.52464283" endTime="0.52464283" parameter="shotgun_select" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+</anim_event_list>

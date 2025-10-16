@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="e6dde8e7-e615-c67d-e4e1-54b0d9cade97">
+ <Files>
+  <File path="blend_tile.dds"/>
+  <File path="blend_tile.dds.1"/>
+  <File path="blend_tile.dds.2"/>
+  <File path="blend_tile.dds.3"/>
+  <File path="blend_tile.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

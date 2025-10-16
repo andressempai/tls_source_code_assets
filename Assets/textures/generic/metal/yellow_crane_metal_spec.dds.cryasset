@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="6dcadd93-a7fe-fb34-d95e-5f18fcf2abff">
+ <Files>
+  <File path="yellow_crane_metal_spec.dds"/>
+  <File path="yellow_crane_metal_spec.dds.1"/>
+  <File path="yellow_crane_metal_spec.dds.2"/>
+  <File path="yellow_crane_metal_spec.dds.3"/>
+  <File path="yellow_crane_metal_spec.dds.4"/>
+  <File path="yellow_crane_metal_spec.dds.5"/>
+  <File path="yellow_crane_metal_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

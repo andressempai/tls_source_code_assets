@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="789a8693-47cb-9777-900d-7c08bd17de92">
+ <Files>
+  <File path="metal_rusty_plane_spec.dds"/>
+  <File path="metal_rusty_plane_spec.dds.1"/>
+  <File path="metal_rusty_plane_spec.dds.2"/>
+  <File path="metal_rusty_plane_spec.dds.3"/>
+  <File path="metal_rusty_plane_spec.dds.4"/>
+  <File path="metal_rusty_plane_spec.dds.5"/>
+  <File path="metal_rusty_plane_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

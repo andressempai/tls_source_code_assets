@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="4987627c-d423-630c-65df-477a9beb9c0d">
+ <Files>
+  <File path="wood_caps_damaged_a_diff.dds"/>
+  <File path="wood_caps_damaged_a_diff.dds.1"/>
+  <File path="wood_caps_damaged_a_diff.dds.2"/>
+  <File path="wood_caps_damaged_a_diff.dds.3"/>
+  <File path="wood_caps_damaged_a_diff.dds.4"/>
+  <File path="wood_caps_damaged_a_diff.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

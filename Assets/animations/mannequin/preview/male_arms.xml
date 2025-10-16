@@ -1,0 +1,12 @@
+<MannequinPreview>
+	<controllerDef filename="animations/mannequin/adb/male_arms_controller_definitions.xml"/>
+	<contexts>
+		<contextData name="FirstPerson" enabled="1" database="animations/mannequin/adb/male_arms.adb" context="FirstPersonContext" model="objects/characters/male_arms/male_arms.cdf"/>
+		<contextData name="FirstPersonUpperBody" enabled="1" database="animations/mannequin/adb/male_arms.adb" context="FirstPersonUpperBodyContext" model="objects/characters/male_arms/male_arms.cdf"/>
+		<contextData name="Pistol" enabled="1" database="animations/mannequin/adb/pistol.adb" context="PistolContext" model="objects/characters/pistol/pistol.cdf"/>
+		<contextData name="shotgun" enabled="1" database="animations/mannequin/adb/shotgun.adb" context="ShotgunContext" model="objects/characters/western_shotgun/western_shotgun.cdf"/>
+		<contextData name="RifleM4" enabled="1" database="animations/mannequin/adb/rifle_m4.adb" context="RifleM4Context" model="objects/characters/rifle_m4/rifle_m4.cdf"/>
+		<contextData name="DoubleBarrelShotgun" enabled="1" database="animations/mannequin/adb/double_barrel_shotgun.adb" context="DoubleBarrelShotgunContext" model="objects/characters/double_barrel_shotgun/double_barrel_shotgun.cdf"/>
+	</contexts>
+	<History StartTime="0" EndTime="0"/>
+</MannequinPreview>

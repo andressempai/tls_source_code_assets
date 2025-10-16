@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Material" guid="7e809172-f34b-a3c1-f8e8-5da4d39bf0a0" timestamp="1742054408">
+	<Files>
+		<File path="bush_round_leaf.mtl"/>
+	</Files>
+	<Details>
+		<Detail name="subMaterialCount">2</Detail>
+		<Detail name="textureCount">3</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./textures/bush_round_leaf_diff.dds</Path>
+		<Path usageCount="1">./textures/bush_round_leaf_ddna.dds</Path>
+		<Path usageCount="1">./textures/bush_round_leaf_sss.dds</Path>
+	</Dependencies>
+</AssetMetadata>

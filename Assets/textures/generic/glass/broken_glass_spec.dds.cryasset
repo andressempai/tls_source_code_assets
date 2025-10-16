@@ -1,0 +1,12 @@
+<AssetMetadata version="0" type="Texture" guid="9ff5b691-b1d6-00c1-7e8b-0a846312c286">
+ <Files>
+  <File path="broken_glass_spec.dds"/>
+  <File path="broken_glass_spec.dds.1"/>
+  <File path="broken_glass_spec.dds.2"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">64</Detail>
+  <Detail name="mipCount">5</Detail>
+ </Details>
+</AssetMetadata>

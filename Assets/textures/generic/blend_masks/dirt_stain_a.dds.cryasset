@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="e28d9d96-f72f-6c71-d0d4-ec8f526edf17">
+ <Files>
+  <File path="dirt_stain_a.dds"/>
+  <File path="dirt_stain_a.dds.1"/>
+  <File path="dirt_stain_a.dds.2"/>
+  <File path="dirt_stain_a.dds.3"/>
+  <File path="dirt_stain_a.dds.4"/>
+  <File path="dirt_stain_a.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="b9f5bf72-1f44-7443-18a5-201b3a6ebbc8">
+ <Files>
+  <File path="river_foamy.dds"/>
+  <File path="river_foamy.dds.1"/>
+  <File path="river_foamy.dds.2"/>
+  <File path="river_foamy.dds.3"/>
+  <File path="river_foamy.dds.4"/>
+  <File path="river_foamy.dds.5"/>
+  <File path="river_foamy.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

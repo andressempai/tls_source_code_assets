@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="f06f2d11-d775-2fde-76af-6d3912674868">
+ <Files>
+  <File path="wood_beams_a_displ.dds"/>
+  <File path="wood_beams_a_displ.dds.1"/>
+  <File path="wood_beams_a_displ.dds.2"/>
+  <File path="wood_beams_a_displ.dds.3"/>
+  <File path="wood_beams_a_displ.dds.4"/>
+  <File path="wood_beams_a_displ.dds.5"/>
+  <File path="wood_beams_a_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,6 @@
+<anim_event_list>
+	<animation name="objects/characters/double_barrel_shotgun/animations/double_barrel_shotgun_fire.caf">
+		<event name="effect" time="0.01766187" endTime="0.022553954" parameter="objects/effects/muzzle_flash/muzzle_flash.pfx" bone="" offset="0,0.69999999,0" dir="0,0,0" model=""/>
+		<event name="audio_trigger" time="0.026366904" endTime="0.026366904" parameter="double_barrel_shotgun_fire" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+</anim_event_list>

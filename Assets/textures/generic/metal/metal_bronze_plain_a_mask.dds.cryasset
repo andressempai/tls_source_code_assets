@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="49cebbbc-5d60-dd37-d29d-59408ce44d9c">
+ <Files>
+  <File path="metal_bronze_plain_a_mask.dds"/>
+  <File path="metal_bronze_plain_a_mask.dds.1"/>
+  <File path="metal_bronze_plain_a_mask.dds.2"/>
+  <File path="metal_bronze_plain_a_mask.dds.3"/>
+  <File path="metal_bronze_plain_a_mask.dds.4"/>
+  <File path="metal_bronze_plain_a_mask.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

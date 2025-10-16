@@ -1,0 +1,11 @@
+<Material MtlFlags="524288" Shader="Vegetation" GenMask="2400801020" StringGenMask="%DETAIL_BENDING%LEAVES%NORMAL_MAP%TEMP_VEGETATION%VERTCOLORS" SurfaceType="" MatTemplate="" Diffuse="0.30946895,0.30946895,0.30946895" Specular="0.033104774,0.033104774,0.033104774" Opacity="1" Shininess="108.88501" AlphaTest="0.34999999" vertModifType="0" LayerAct="1">
+	<Textures>
+		<Texture Map="Diffuse" File="./textures/leaves_a.dds">
+			<TexMod TexMod_RotateType="0" TexMod_TexGenType="0" TexMod_bTexGenProjected="0"/>
+		</Texture>
+		<Texture Map="Bumpmap" File="./textures/leaves_a_ddna.dds">
+			<TexMod TexMod_RotateType="0" TexMod_TexGenType="0" TexMod_bTexGenProjected="0"/>
+		</Texture>
+	</Textures>
+	<PublicParams BackDiffuseMultiplier="1" CapOpacityFalloff="1" NormalViewDependency="0.5" TransmittanceColor="1,1,0.60000002" VertexAlphaBlendFactor="1" bendDetailBranchAmplitude="0.1" bendDetailFrequency="0.60000002" bendDetailLeafAmplitude="0.050000001"/>
+</Material>

@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="d4b0f776-c6a7-d09e-8051-76d0a89a952f">
+	<Files>
+		<File path="western_shotgun_albedo.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">2048</Detail>
+		<Detail name="mipCount">10</Detail>
+	</Details>
+</AssetMetadata>

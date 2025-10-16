@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="1a571e10-2300-086d-2244-525db8efcb57">
+	<Files>
+		<File path="western_shotgun_ddna.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">2048</Detail>
+		<Detail name="mipCount">10</Detail>
+	</Details>
+</AssetMetadata>

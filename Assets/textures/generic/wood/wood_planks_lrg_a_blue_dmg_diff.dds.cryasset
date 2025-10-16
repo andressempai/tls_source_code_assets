@@ -1,0 +1,17 @@
+<AssetMetadata version="0" type="Texture" guid="30052b30-d36b-7dd6-f8a8-0a2a7042752a">
+ <Files>
+  <File path="wood_planks_lrg_a_blue_dmg_diff.dds"/>
+  <File path="wood_planks_lrg_a_blue_dmg_diff.dds.1"/>
+  <File path="wood_planks_lrg_a_blue_dmg_diff.dds.2"/>
+  <File path="wood_planks_lrg_a_blue_dmg_diff.dds.3"/>
+  <File path="wood_planks_lrg_a_blue_dmg_diff.dds.4"/>
+  <File path="wood_planks_lrg_a_blue_dmg_diff.dds.5"/>
+  <File path="wood_planks_lrg_a_blue_dmg_diff.dds.6"/>
+  <File path="wood_planks_lrg_a_blue_dmg_diff.dds.7"/>
+ </Files>
+ <Details>
+  <Detail name="width">2048</Detail>
+  <Detail name="height">2048</Detail>
+  <Detail name="mipCount">10</Detail>
+ </Details>
+</AssetMetadata>

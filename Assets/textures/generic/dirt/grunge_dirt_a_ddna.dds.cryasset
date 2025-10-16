@@ -1,0 +1,23 @@
+<AssetMetadata version="0" type="Texture" guid="4084c474-3b51-818f-6a43-60d981734c2b">
+ <Files>
+  <File path="grunge_dirt_a_ddna.dds"/>
+  <File path="grunge_dirt_a_ddna.dds.a"/>
+  <File path="grunge_dirt_a_ddna.dds.1"/>
+  <File path="grunge_dirt_a_ddna.dds.1a"/>
+  <File path="grunge_dirt_a_ddna.dds.2"/>
+  <File path="grunge_dirt_a_ddna.dds.2a"/>
+  <File path="grunge_dirt_a_ddna.dds.3"/>
+  <File path="grunge_dirt_a_ddna.dds.3a"/>
+  <File path="grunge_dirt_a_ddna.dds.4"/>
+  <File path="grunge_dirt_a_ddna.dds.4a"/>
+  <File path="grunge_dirt_a_ddna.dds.5"/>
+  <File path="grunge_dirt_a_ddna.dds.5a"/>
+  <File path="grunge_dirt_a_ddna.dds.6"/>
+  <File path="grunge_dirt_a_ddna.dds.6a"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,17 @@
+<AssetMetadata version="0" type="Texture" guid="2568c23a-4f98-4a95-a4bb-4e74a98103c9">
+ <Files>
+  <File path="moss_green_a_diff.dds"/>
+  <File path="moss_green_a_diff.dds.1"/>
+  <File path="moss_green_a_diff.dds.2"/>
+  <File path="moss_green_a_diff.dds.3"/>
+  <File path="moss_green_a_diff.dds.4"/>
+  <File path="moss_green_a_diff.dds.5"/>
+  <File path="moss_green_a_diff.dds.6"/>
+  <File path="moss_green_a_diff.dds.7"/>
+ </Files>
+ <Details>
+  <Detail name="width">2048</Detail>
+  <Detail name="height">2048</Detail>
+  <Detail name="mipCount">10</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="31ff607d-b4e7-c48d-138b-27caa57d0231">
+ <Files>
+  <File path="interlace_ddn.dds"/>
+  <File path="interlace_ddn.dds.1"/>
+  <File path="interlace_ddn.dds.2"/>
+  <File path="interlace_ddn.dds.3"/>
+  <File path="interlace_ddn.dds.4"/>
+  <File path="interlace_ddn.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="25b1ff4c-b7da-ad8f-d5fa-0e89b630b1e3">
+ <Files>
+  <File path="gold_spec.dds"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

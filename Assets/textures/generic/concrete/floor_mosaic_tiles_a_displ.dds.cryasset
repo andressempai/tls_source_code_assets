@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="c7fb3721-b692-eea4-38df-23b9dd318d46">
+ <Files>
+  <File path="floor_mosaic_tiles_a_displ.dds"/>
+  <File path="floor_mosaic_tiles_a_displ.dds.1"/>
+  <File path="floor_mosaic_tiles_a_displ.dds.2"/>
+  <File path="floor_mosaic_tiles_a_displ.dds.3"/>
+  <File path="floor_mosaic_tiles_a_displ.dds.4"/>
+  <File path="floor_mosaic_tiles_a_displ.dds.5"/>
+  <File path="floor_mosaic_tiles_a_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

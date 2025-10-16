@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Mesh" guid="e6bd304b-3d3d-ee91-5bb3-e648949bf31d">
+	<Files>
+		<File path="first_aid_kit.cgf"/>
+	</Files>
+	<Details>
+		<Detail name="materialCount">3</Detail>
+		<Detail name="triangleCount">284</Detail>
+		<Detail name="vertexCount">314</Detail>
+		<Detail name="16BitPrecision">false</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">objects/stage_elements/first_aid_kit/first_aid_kit.mtl</Path>
+	</Dependencies>
+</AssetMetadata>

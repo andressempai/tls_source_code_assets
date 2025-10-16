@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Material" guid="9ddb32d8-9be2-b56c-8bf4-3de8e4bf3e46" timestamp="1742398691">
+	<Files>
+		<File path="grass_tall.mtl"/>
+	</Files>
+	<Details>
+		<Detail name="subMaterialCount">0</Detail>
+		<Detail name="textureCount">3</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./textures/ground_cover_nofern_diff.dds</Path>
+		<Path usageCount="1">./textures/ground_cover_nofern_ddna.dds</Path>
+		<Path usageCount="1">./textures/ground_cover_nofern_sss.dds</Path>
+	</Dependencies>
+</AssetMetadata>

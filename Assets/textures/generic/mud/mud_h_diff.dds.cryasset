@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="977ad83c-d35d-4e0f-1e84-83d14fbe1636">
+ <Files>
+  <File path="mud_h_diff.dds"/>
+  <File path="mud_h_diff.dds.1"/>
+  <File path="mud_h_diff.dds.2"/>
+  <File path="mud_h_diff.dds.3"/>
+  <File path="mud_h_diff.dds.4"/>
+  <File path="mud_h_diff.dds.5"/>
+  <File path="mud_h_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

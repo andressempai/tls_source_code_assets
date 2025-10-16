@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="62457346-7617-1f02-09e1-979a8e47561d">
+ <Files>
+  <File path="stabmask_displ.dds"/>
+  <File path="stabmask_displ.dds.1"/>
+  <File path="stabmask_displ.dds.2"/>
+  <File path="stabmask_displ.dds.3"/>
+  <File path="stabmask_displ.dds.4"/>
+  <File path="stabmask_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="b9246055-403c-faff-222a-fc92767417e5">
+ <Files>
+  <File path="advert_sign_glass2_diff.dds"/>
+  <File path="advert_sign_glass2_diff.dds.1"/>
+  <File path="advert_sign_glass2_diff.dds.2"/>
+  <File path="advert_sign_glass2_diff.dds.3"/>
+  <File path="advert_sign_glass2_diff.dds.4"/>
+  <File path="advert_sign_glass2_diff.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

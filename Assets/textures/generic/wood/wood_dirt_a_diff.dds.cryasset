@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="dba163f2-8726-81e3-e80d-4c505884622d">
+ <Files>
+  <File path="wood_dirt_a_diff.dds"/>
+  <File path="wood_dirt_a_diff.dds.1"/>
+  <File path="wood_dirt_a_diff.dds.2"/>
+  <File path="wood_dirt_a_diff.dds.3"/>
+  <File path="wood_dirt_a_diff.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

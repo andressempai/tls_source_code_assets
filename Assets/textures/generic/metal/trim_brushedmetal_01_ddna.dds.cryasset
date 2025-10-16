@@ -1,0 +1,23 @@
+<AssetMetadata version="0" type="Texture" guid="e451d5d4-0288-9326-dcaa-59cbc6771df4">
+ <Files>
+  <File path="trim_brushedmetal_01_ddna.dds"/>
+  <File path="trim_brushedmetal_01_ddna.dds.a"/>
+  <File path="trim_brushedmetal_01_ddna.dds.1"/>
+  <File path="trim_brushedmetal_01_ddna.dds.1a"/>
+  <File path="trim_brushedmetal_01_ddna.dds.2"/>
+  <File path="trim_brushedmetal_01_ddna.dds.2a"/>
+  <File path="trim_brushedmetal_01_ddna.dds.3"/>
+  <File path="trim_brushedmetal_01_ddna.dds.3a"/>
+  <File path="trim_brushedmetal_01_ddna.dds.4"/>
+  <File path="trim_brushedmetal_01_ddna.dds.4a"/>
+  <File path="trim_brushedmetal_01_ddna.dds.5"/>
+  <File path="trim_brushedmetal_01_ddna.dds.5a"/>
+  <File path="trim_brushedmetal_01_ddna.dds.6"/>
+  <File path="trim_brushedmetal_01_ddna.dds.6a"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

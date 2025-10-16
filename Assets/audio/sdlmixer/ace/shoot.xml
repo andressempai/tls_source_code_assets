@@ -1,0 +1,34 @@
+<AudioSystemData name="shoot" version="5" triggers="3">
+	<ImplData events="3"/>
+	<Triggers>
+		<Trigger name="double_barrel_shotgun_fire" path="double_barrel_shotgun">
+			<Event name="double_barrel_shotgun_fire.ogg" path="shoot/double_barrel_shotgun" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+	
+		<Trigger name="pistol_fire" path="pistol">
+			<Event name="pistol_fire.ogg" path="shoot/pistol" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+		
+		<Trigger name="rifle_m4_fire" path="rifle_m4">
+			<Event name="rifle_m4_fire.ogg" path="shoot/rifle_m4" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+		
+		<Trigger name="american_shotgun_fire" path="shotgun">
+			<Event name="american_shotgun_fire.ogg" path="shoot/shotgun" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+		
+		<Trigger name="american_shotgun_back" path="shotgun">
+			<Event name="american_shotgun_back.ogg" path="shoot/shotgun" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+	</Triggers>
+	<EditorData>
+		<Library />
+		<Folders>
+			<Folder name="double_barrel_shotgun"/>
+			<Folder name="pistol"/>
+			<Folder name="rifle_m4"/>
+			<Folder name="shotgun"/>
+		</Folders>
+		<Controls />
+	</EditorData>
+</AudioSystemData>

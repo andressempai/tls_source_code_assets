@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="52c96542-2f3d-70e3-fd22-a7c012d9ac36">
+ <Files>
+  <File path="wood_fine_a_mask.dds"/>
+  <File path="wood_fine_a_mask.dds.1"/>
+  <File path="wood_fine_a_mask.dds.2"/>
+  <File path="wood_fine_a_mask.dds.3"/>
+  <File path="wood_fine_a_mask.dds.4"/>
+  <File path="wood_fine_a_mask.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

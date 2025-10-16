@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="dcbd3e7b-12cb-8330-d16a-e7e2631bdee7">
+ <Files>
+  <File path="pink_diff.dds"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

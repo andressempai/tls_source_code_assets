@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="5a1894b2-91b7-6f51-a574-d701d5241dce">
+ <Files>
+  <File path="black_white_gradient_mask.dds"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

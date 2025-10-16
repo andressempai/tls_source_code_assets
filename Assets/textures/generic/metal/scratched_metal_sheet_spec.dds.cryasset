@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="e42ed18f-2428-5b1a-3f05-8ac32f8fe194">
+ <Files>
+  <File path="scratched_metal_sheet_spec.dds"/>
+  <File path="scratched_metal_sheet_spec.dds.1"/>
+  <File path="scratched_metal_sheet_spec.dds.2"/>
+  <File path="scratched_metal_sheet_spec.dds.3"/>
+  <File path="scratched_metal_sheet_spec.dds.4"/>
+  <File path="scratched_metal_sheet_spec.dds.5"/>
+  <File path="scratched_metal_sheet_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

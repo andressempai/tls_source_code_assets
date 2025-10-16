@@ -1,0 +1,21 @@
+<AudioSystemData name="reload" version="5" triggers="3">
+	<ImplData events="3"/>
+	<Triggers>
+		<Trigger name="double_barrel_shotgun_reload_close" path="double_barrel_shotgun">
+			<Event name="double_barrel_shotgun_reload_close.ogg" path="reload/double_barrel_shotgun" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+		<Trigger name="double_barrel_shotgun_reload_insert" path="double_barrel_shotgun">
+			<Event name="double_barrel_shotgun_reload_insert.ogg" path="reload/double_barrel_shotgun" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+		<Trigger name="double_barrel_shotgun_reload_open" path="double_barrel_shotgun">
+			<Event name="double_barrel_shotgun_reload_open.ogg" path="reload/double_barrel_shotgun" type="start" volume="-5" loop_count="1"/>
+		</Trigger>
+	</Triggers>
+	<EditorData>
+		<Library/>
+		<Folders>
+			<Folder name="double_barrel_shotgun"/>
+		</Folders>
+		<Controls/>
+	</EditorData>
+</AudioSystemData>

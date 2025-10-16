@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="1baea6e8-658c-3100-fbc2-0be22e658bac">
+ <Files>
+  <File path="concrete_new_detail.dds"/>
+  <File path="concrete_new_detail.dds.1"/>
+  <File path="concrete_new_detail.dds.2"/>
+  <File path="concrete_new_detail.dds.3"/>
+  <File path="concrete_new_detail.dds.4"/>
+  <File path="concrete_new_detail.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

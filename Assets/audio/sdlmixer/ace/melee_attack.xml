@@ -1,0 +1,23 @@
+<AudioSystemData name="melee_attack" version="5" triggers="2">
+	<ImplData events="2"/>
+	<Triggers>
+		<Trigger name="zombie_melee_attack" path="zombie">
+			<Event name="zombie_melee_attack.ogg" path="melee_attack/zombie" type="start" volume="-5" enable_dist_attenuation="true" attenuation_dist_min="0" attenuation_dist_max="30" loop_count="1"/>
+		</Trigger>
+	</Triggers>
+	
+	<Triggers>
+		<Trigger name="perderos_melee_attack" path="perderos">
+			<Event name="perderos_melee_attack.ogg" path="melee_attack/perderos" type="start" volume="-5" enable_dist_attenuation="true" attenuation_dist_min="0" attenuation_dist_max="30" loop_count="1"/>
+		</Trigger>
+	</Triggers>
+	
+	<EditorData>
+		<Library/>
+		<Folders>
+			<Folder name="zombie"/>
+			<Folder name="perderos"/>
+		</Folders>
+		<Controls/>
+	</EditorData>
+</AudioSystemData>

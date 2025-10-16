@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="56cb809a-1b61-bfa7-3371-abf35381c6e6">
+ <Files>
+  <File path="ruler_standard_ddn.dds"/>
+  <File path="ruler_standard_ddn.dds.1"/>
+  <File path="ruler_standard_ddn.dds.2"/>
+  <File path="ruler_standard_ddn.dds.3"/>
+  <File path="ruler_standard_ddn.dds.4"/>
+  <File path="ruler_standard_ddn.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

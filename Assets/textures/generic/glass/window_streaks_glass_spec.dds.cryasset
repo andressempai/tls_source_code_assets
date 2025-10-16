@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="780d6edc-0cf2-c0a3-1a98-371dae3d176c">
+ <Files>
+  <File path="window_streaks_glass_spec.dds"/>
+  <File path="window_streaks_glass_spec.dds.1"/>
+  <File path="window_streaks_glass_spec.dds.2"/>
+  <File path="window_streaks_glass_spec.dds.3"/>
+  <File path="window_streaks_glass_spec.dds.4"/>
+  <File path="window_streaks_glass_spec.dds.5"/>
+  <File path="window_streaks_glass_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

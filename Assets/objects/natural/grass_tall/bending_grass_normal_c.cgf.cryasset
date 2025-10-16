@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Mesh" guid="700708ac-fac4-3be7-2a4a-69c3e9a76d39">
+	<Files>
+		<File path="bending_grass_normal_c.cgf"/>
+		<File path="bending_grass_normal_c_lod1.cgf"/>
+	</Files>
+	<Details>
+		<Detail name="materialCount">2</Detail>
+		<Detail name="triangleCount">35</Detail>
+		<Detail name="vertexCount">50</Detail>
+		<Detail name="16BitPrecision">false</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./grass_tall.mtl</Path>
+	</Dependencies>
+</AssetMetadata>

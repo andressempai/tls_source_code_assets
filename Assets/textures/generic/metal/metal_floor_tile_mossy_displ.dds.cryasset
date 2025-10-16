@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="0c1d264d-a6d3-1f08-f0b1-f186248857f2">
+ <Files>
+  <File path="metal_floor_tile_mossy_displ.dds"/>
+  <File path="metal_floor_tile_mossy_displ.dds.1"/>
+  <File path="metal_floor_tile_mossy_displ.dds.2"/>
+  <File path="metal_floor_tile_mossy_displ.dds.3"/>
+  <File path="metal_floor_tile_mossy_displ.dds.4"/>
+  <File path="metal_floor_tile_mossy_displ.dds.5"/>
+  <File path="metal_floor_tile_mossy_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

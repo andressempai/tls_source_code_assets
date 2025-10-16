@@ -1,0 +1,13 @@
+<AssetMetadata version="0" type="Material" guid="91df2e36-d9dd-364c-bf1e-18fb08b014d0" timestamp="1747410185">
+	<Files>
+		<File path="rifle_m4.mtl"/>
+	</Files>
+	<Details>
+		<Detail name="subMaterialCount">0</Detail>
+		<Detail name="textureCount">2</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./textures/rifle_m4_albedo.dds</Path>
+		<Path usageCount="1">./textures/rifle_m4_ddn.dds</Path>
+	</Dependencies>
+</AssetMetadata>

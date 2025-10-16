@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="e0c7b8eb-830d-b2ab-b527-38a0f1137a5d">
+ <Files>
+  <File path="burned_ash_decal.dds"/>
+  <File path="burned_ash_decal.dds.1"/>
+  <File path="burned_ash_decal.dds.2"/>
+  <File path="burned_ash_decal.dds.3"/>
+  <File path="burned_ash_decal.dds.4"/>
+  <File path="burned_ash_decal.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

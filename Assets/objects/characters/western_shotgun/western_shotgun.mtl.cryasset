@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Material" guid="d2888f10-1ce8-0393-2484-7e6191d5ccc9" timestamp="1750358037">
+	<Files>
+		<File path="western_shotgun.mtl"/>
+	</Files>
+	<Details>
+		<Detail name="subMaterialCount">0</Detail>
+		<Detail name="textureCount">3</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./textures/western_shotgun_albedo.dds</Path>
+		<Path usageCount="1">./textures/western_shotgun_ddna.dds</Path>
+		<Path usageCount="1">./textures/western_shotgun_spec.dds</Path>
+	</Dependencies>
+</AssetMetadata>

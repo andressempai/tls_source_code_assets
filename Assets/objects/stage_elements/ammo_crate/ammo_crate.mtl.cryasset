@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Material" guid="49cdb7eb-8943-27c5-4ec2-92b13af019e8" timestamp="1742221928">
+	<Files>
+		<File path="ammo_crate.mtl"/>
+	</Files>
+	<Details>
+		<Detail name="subMaterialCount">2</Detail>
+		<Detail name="textureCount">3</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./textures/ammo_crate_grey_diff.dds</Path>
+		<Path usageCount="1">./textures/ammo_crate_ddna.dds</Path>
+		<Path usageCount="1">./textures/ammo_crate_spec.dds</Path>
+	</Dependencies>
+</AssetMetadata>

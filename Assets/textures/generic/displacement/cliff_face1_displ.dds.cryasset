@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="2bf9bdf0-6885-b269-0ec4-cf6892ca5276">
+ <Files>
+  <File path="cliff_face1_displ.dds"/>
+  <File path="cliff_face1_displ.dds.1"/>
+  <File path="cliff_face1_displ.dds.2"/>
+  <File path="cliff_face1_displ.dds.3"/>
+  <File path="cliff_face1_displ.dds.4"/>
+  <File path="cliff_face1_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,12 @@
+<AssetMetadata version="0" type="Material" guid="00493af8-7357-124c-7f23-c4d7d14de7e1" timestamp="1741901260">
+	<Files>
+		<File path="first_aid_kit.mtl"/>
+	</Files>
+	<Details>
+		<Detail name="subMaterialCount">0</Detail>
+		<Detail name="textureCount">1</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./textures/red_cross_albedo.dds</Path>
+	</Dependencies>
+</AssetMetadata>

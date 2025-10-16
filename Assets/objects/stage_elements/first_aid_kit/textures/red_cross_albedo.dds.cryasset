@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="c9313f04-f01b-9932-c03d-b0a0c81fe9a7">
+	<Files>
+		<File path="red_cross_albedo.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">1024</Detail>
+		<Detail name="height">1024</Detail>
+		<Detail name="mipCount">9</Detail>
+	</Details>
+</AssetMetadata>

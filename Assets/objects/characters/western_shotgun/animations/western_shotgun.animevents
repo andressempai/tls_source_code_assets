@@ -1,0 +1,7 @@
+<anim_event_list>
+	<animation name="objects/characters/western_shotgun/animations/western_shotgun_fire.caf">
+		<event name="effect" time="0.029555552" endTime="0.029555552" parameter="objects/effects/muzzle_flash/muzzle_flash.pfx" bone="" offset="-2.8199665e-14,0.66605163,0.0083043464" dir="0,0,0" model=""/>
+		<event name="audio_trigger" time="0.023222221" endTime="0.023222221" parameter="american_shotgun_fire" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="audio_trigger" time="0.49555552" endTime="0.49555552" parameter="american_shotgun_back" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+	</animation>
+</anim_event_list>

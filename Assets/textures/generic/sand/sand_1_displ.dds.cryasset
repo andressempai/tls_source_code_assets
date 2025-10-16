@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="9c6f50d9-aff7-5838-dfeb-5aa3a63e450c">
+ <Files>
+  <File path="sand_1_displ.dds"/>
+  <File path="sand_1_displ.dds.1"/>
+  <File path="sand_1_displ.dds.2"/>
+  <File path="sand_1_displ.dds.3"/>
+  <File path="sand_1_displ.dds.4"/>
+  <File path="sand_1_displ.dds.5"/>
+  <File path="sand_1_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

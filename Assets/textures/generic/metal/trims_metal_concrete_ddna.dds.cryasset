@@ -1,0 +1,23 @@
+<AssetMetadata version="0" type="Texture" guid="a95ba097-a5c5-99af-7109-0c052240ffa0">
+ <Files>
+  <File path="trims_metal_concrete_ddna.dds"/>
+  <File path="trims_metal_concrete_ddna.dds.a"/>
+  <File path="trims_metal_concrete_ddna.dds.1"/>
+  <File path="trims_metal_concrete_ddna.dds.1a"/>
+  <File path="trims_metal_concrete_ddna.dds.2"/>
+  <File path="trims_metal_concrete_ddna.dds.2a"/>
+  <File path="trims_metal_concrete_ddna.dds.3"/>
+  <File path="trims_metal_concrete_ddna.dds.3a"/>
+  <File path="trims_metal_concrete_ddna.dds.4"/>
+  <File path="trims_metal_concrete_ddna.dds.4a"/>
+  <File path="trims_metal_concrete_ddna.dds.5"/>
+  <File path="trims_metal_concrete_ddna.dds.5a"/>
+  <File path="trims_metal_concrete_ddna.dds.6"/>
+  <File path="trims_metal_concrete_ddna.dds.6a"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

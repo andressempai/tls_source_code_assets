@@ -1,0 +1,52 @@
+<ControllerDef>
+	<Tags filename="animations/mannequin/adb/male_arms_tags.xml"/>
+	<Fragments filename="animations/mannequin/adb/male_arms_fragmentIds.xml"/>
+	<FragmentDefs>
+		<idle scopes="FirstPerson">
+			<Override tags="Pistol" scopes="FirstPerson+Pistol"/>
+			<Override tags="shotgun" scopes="FirstPerson+shotgun"/>
+			<Override tags="RifleM4" scopes="FirstPerson+RifleM4"/>
+			<Override tags="DoubleBarrelShotgun" scopes="FirstPerson+DoubleBarrelShotgun"/>
+		</idle>
+		<walk scopes="FirstPerson">
+			<Override tags="Pistol" scopes="FirstPerson+Pistol"/>
+			<Override tags="shotgun" scopes="FirstPerson+shotgun"/>
+			<Override tags="RifleM4" scopes="FirstPerson+RifleM4"/>
+			<Override tags="DoubleBarrelShotgun" scopes="FirstPerson+DoubleBarrelShotgun"/>
+		</walk>
+		<shoot scopes="FirstPersonUpperBody">
+			<Override tags="Pistol" scopes="FirstPersonUpperBody+Pistol"/>
+			<Override tags="shotgun" scopes="FirstPersonUpperBody+shotgun"/>
+			<Override tags="RifleM4" scopes="FirstPersonUpperBody+RifleM4"/>
+			<Override tags="DoubleBarrelShotgun" scopes="FirstPersonUpperBody+DoubleBarrelShotgun"/>
+		</shoot>
+		<lower scopes="FirstPerson">
+			<Override tags="Pistol" scopes="FirstPerson+Pistol"/>
+			<Override tags="shotgun" scopes="FirstPerson+shotgun"/>
+			<Override tags="RifleM4" scopes="FirstPerson+RifleM4"/>
+			<Override tags="DoubleBarrelShotgun" scopes="FirstPerson+DoubleBarrelShotgun"/>
+		</lower>
+		<raise scopes="FirstPerson">
+			<Override tags="Pistol" scopes="FirstPerson+Pistol"/>
+			<Override tags="shotgun" scopes="FirstPerson+shotgun"/>
+			<Override tags="RifleM4" scopes="FirstPerson+RifleM4"/>
+			<Override tags="DoubleBarrelShotgun" scopes="FirstPerson+DoubleBarrelShotgun"/>
+		</raise>
+	</FragmentDefs>
+	<ScopeContextDefs>
+		<FirstPersonContext/>
+		<FirstPersonUpperBodyContext/>
+		<PistolContext/>
+		<ShotgunContext/>
+		<RifleM4Context/>
+		<DoubleBarrelShotgunContext/>
+	</ScopeContextDefs>
+	<ScopeDefs>
+		<FirstPerson layer="0" numLayers="3" context="FirstPersonContext"/>
+		<FirstPersonUpperBody layer="3" numLayers="2" context="FirstPersonUpperBodyContext"/>
+		<Pistol layer="0" numLayers="3" context="PistolContext"/>
+		<shotgun layer="0" numLayers="3" context="ShotgunContext"/>
+		<RifleM4 layer="0" numLayers="3" context="RifleM4Context"/>
+		<DoubleBarrelShotgun layer="0" numLayers="3" context="DoubleBarrelShotgunContext"/>
+	</ScopeDefs>
+</ControllerDef>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="7604ccc7-c644-78ee-02f4-b4e87ed108f7">
+ <Files>
+  <File path="glass_squares_rough_ddn.dds"/>
+  <File path="glass_squares_rough_ddn.dds.1"/>
+  <File path="glass_squares_rough_ddn.dds.2"/>
+  <File path="glass_squares_rough_ddn.dds.3"/>
+  <File path="glass_squares_rough_ddn.dds.4"/>
+  <File path="glass_squares_rough_ddn.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

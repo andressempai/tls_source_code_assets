@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="a1dc6860-a154-d148-6763-c0454b204872">
+ <Files>
+  <File path="metal_bumpy_dmap.dds"/>
+  <File path="metal_bumpy_dmap.dds.1"/>
+  <File path="metal_bumpy_dmap.dds.2"/>
+  <File path="metal_bumpy_dmap.dds.3"/>
+  <File path="metal_bumpy_dmap.dds.4"/>
+  <File path="metal_bumpy_dmap.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

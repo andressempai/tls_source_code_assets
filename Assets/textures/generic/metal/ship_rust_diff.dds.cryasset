@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="483c4b4b-b3c9-800b-04d0-751d6ad50514">
+ <Files>
+  <File path="ship_rust_diff.dds"/>
+  <File path="ship_rust_diff.dds.1"/>
+  <File path="ship_rust_diff.dds.2"/>
+  <File path="ship_rust_diff.dds.3"/>
+  <File path="ship_rust_diff.dds.4"/>
+  <File path="ship_rust_diff.dds.5"/>
+  <File path="ship_rust_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

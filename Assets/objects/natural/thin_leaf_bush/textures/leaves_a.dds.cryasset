@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="d91cb861-aad0-b341-0ed1-cbf354dde976">
+	<Files>
+		<File path="leaves_a.dds"/>
+		<File path="leaves_a.dds.1"/>
+		<File path="leaves_a.dds.2"/>
+		<File path="leaves_a.dds.3"/>
+		<File path="leaves_a.dds.4"/>
+		<File path="leaves_a.dds.5"/>
+	</Files>
+	<Details>
+		<Detail name="width">512</Detail>
+		<Detail name="height">1024</Detail>
+		<Detail name="mipCount">8</Detail>
+	</Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="a79c3fbf-1cc5-b6ee-351f-54bef03b3783">
+ <Files>
+  <File path="floor_stone_paver_a_displ.dds"/>
+  <File path="floor_stone_paver_a_displ.dds.1"/>
+  <File path="floor_stone_paver_a_displ.dds.2"/>
+  <File path="floor_stone_paver_a_displ.dds.3"/>
+  <File path="floor_stone_paver_a_displ.dds.4"/>
+  <File path="floor_stone_paver_a_displ.dds.5"/>
+  <File path="floor_stone_paver_a_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="f0214cb8-4deb-cbc5-2eac-31f7cb809e41">
+	<Files>
+		<File path="aerial_grass_rock_displ.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">2048</Detail>
+		<Detail name="mipCount">10</Detail>
+	</Details>
+</AssetMetadata>

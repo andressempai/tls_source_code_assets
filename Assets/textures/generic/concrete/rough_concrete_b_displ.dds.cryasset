@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="763db429-c4fb-5484-4afe-b13e0748f950">
+ <Files>
+  <File path="rough_concrete_b_displ.dds"/>
+  <File path="rough_concrete_b_displ.dds.1"/>
+  <File path="rough_concrete_b_displ.dds.2"/>
+  <File path="rough_concrete_b_displ.dds.3"/>
+  <File path="rough_concrete_b_displ.dds.4"/>
+  <File path="rough_concrete_b_displ.dds.5"/>
+  <File path="rough_concrete_b_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

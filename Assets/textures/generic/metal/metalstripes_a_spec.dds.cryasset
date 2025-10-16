@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="88640815-bc99-603a-8992-1670b5b4f29e">
+ <Files>
+  <File path="metalstripes_a_spec.dds"/>
+  <File path="metalstripes_a_spec.dds.1"/>
+  <File path="metalstripes_a_spec.dds.2"/>
+  <File path="metalstripes_a_spec.dds.3"/>
+  <File path="metalstripes_a_spec.dds.4"/>
+  <File path="metalstripes_a_spec.dds.5"/>
+  <File path="metalstripes_a_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

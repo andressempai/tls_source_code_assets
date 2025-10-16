@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="d8f064c1-e8f9-9734-34f7-25eec7d80098">
+ <Files>
+  <File path="palmtrunk_90_detail.dds"/>
+  <File path="palmtrunk_90_detail.dds.1"/>
+  <File path="palmtrunk_90_detail.dds.2"/>
+  <File path="palmtrunk_90_detail.dds.3"/>
+  <File path="palmtrunk_90_detail.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

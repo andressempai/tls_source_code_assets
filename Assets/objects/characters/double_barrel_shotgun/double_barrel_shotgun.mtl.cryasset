@@ -1,0 +1,13 @@
+<AssetMetadata version="0" type="Material" guid="bee5cb8e-08b7-aa34-1524-626e4fd651ac" timestamp="1747667738">
+	<Files>
+		<File path="double_barrel_shotgun.mtl"/>
+	</Files>
+	<Details>
+		<Detail name="subMaterialCount">0</Detail>
+		<Detail name="textureCount">2</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./textures/double_barrel_shotgun_albedo.dds</Path>
+		<Path usageCount="1">./textures/double_barrel_shotgun_ddna.dds</Path>
+	</Dependencies>
+</AssetMetadata>

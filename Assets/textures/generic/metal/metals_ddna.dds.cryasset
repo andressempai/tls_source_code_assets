@@ -1,0 +1,11 @@
+<AssetMetadata version="0" type="Texture" guid="0909ad51-71ae-d254-d41e-c2def340dce0">
+ <Files>
+  <File path="metals_ddna.dds"/>
+  <File path="metals_ddna.dds.a"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="e4e5fbb0-9c20-0595-e966-3081ea9e8b00">
+ <Files>
+  <File path="trims_metal_concrete_diff.dds"/>
+  <File path="trims_metal_concrete_diff.dds.1"/>
+  <File path="trims_metal_concrete_diff.dds.2"/>
+  <File path="trims_metal_concrete_diff.dds.3"/>
+  <File path="trims_metal_concrete_diff.dds.4"/>
+  <File path="trims_metal_concrete_diff.dds.5"/>
+  <File path="trims_metal_concrete_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="fe7f01f3-8f62-3ce0-77a9-bc4ac4be5991">
+ <Files>
+  <File path="smoke_mask_displ.dds"/>
+  <File path="smoke_mask_displ.dds.1"/>
+  <File path="smoke_mask_displ.dds.2"/>
+  <File path="smoke_mask_displ.dds.3"/>
+  <File path="smoke_mask_displ.dds.4"/>
+  <File path="smoke_mask_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,13 @@
+<AssetMetadata version="0" type="Texture" guid="40077800-30bf-87e9-f843-14eee52d21d9">
+ <Files>
+  <File path="rope_ddn.dds"/>
+  <File path="rope_ddn.dds.1"/>
+  <File path="rope_ddn.dds.2"/>
+  <File path="rope_ddn.dds.3"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">128</Detail>
+  <Detail name="mipCount">6</Detail>
+ </Details>
+</AssetMetadata>

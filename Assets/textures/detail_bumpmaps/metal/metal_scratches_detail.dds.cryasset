@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="28059276-7c9d-801f-3c2e-312b2ac20944">
+ <Files>
+  <File path="metal_scratches_detail.dds"/>
+  <File path="metal_scratches_detail.dds.1"/>
+  <File path="metal_scratches_detail.dds.2"/>
+  <File path="metal_scratches_detail.dds.3"/>
+  <File path="metal_scratches_detail.dds.4"/>
+  <File path="metal_scratches_detail.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

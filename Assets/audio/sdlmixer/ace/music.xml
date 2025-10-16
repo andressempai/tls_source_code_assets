@@ -1,0 +1,25 @@
+<AudioSystemData name="music" version="5" triggers="2" parameters="1">
+	<ImplData events="2" parametersadvanced="1"/>
+	<Triggers>
+		<Trigger name="level_01_village" path="level_01_village">
+			<Event name="level_01_village.ogg" path="music/level_01_village" type="start" volume="-15" loop_count="0"/>
+		</Trigger>
+		
+		<Trigger name="main_menu" path="main_menu">
+			<Event name="main_menu.ogg" path="music/main_menu" type="start" volume="-5" loop_count="0"/>
+		</Trigger>
+	</Triggers>
+	<Parameters>
+		<Parameter name="level_01_village_param" path="level_01_village">
+			<Event name="level_01_village.ogg" path="music/level_01_village" value_multiplier="1"/>
+		</Parameter>
+	</Parameters>
+	<EditorData>
+		<Library/>
+		<Folders>
+			<Folder name="level_01_village"/>
+			<Folder name="main_menu"/>
+		</Folders>
+		<Controls/>
+	</EditorData>
+</AudioSystemData>

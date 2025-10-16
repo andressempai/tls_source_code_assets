@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="c3f1f6f9-1db6-0edd-0501-0affd2895b16">
+ <Files>
+  <File path="mud_c_blend.dds"/>
+  <File path="mud_c_blend.dds.1"/>
+  <File path="mud_c_blend.dds.2"/>
+  <File path="mud_c_blend.dds.3"/>
+  <File path="mud_c_blend.dds.4"/>
+  <File path="mud_c_blend.dds.5"/>
+  <File path="mud_c_blend.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

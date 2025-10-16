@@ -1,0 +1,11 @@
+<AssetMetadata version="0" type="Character" guid="2ab23419-8fa1-095f-850b-95e4b70a5ddc">
+	<Files>
+		<File path="double_barrel_shotgun.cdf"/>
+	</Files>
+	<Details/>
+	<Dependencies>
+		<Path>objects/characters/double_barrel_shotgun/double_barrel_shotgun.chr</Path>
+		<Path>objects/characters/double_barrel_shotgun/double_barrel_shotgun.skin</Path>
+		<Path>objects/characters/double_barrel_shotgun/double_barrel_shotgun.mtl</Path>
+	</Dependencies>
+</AssetMetadata>

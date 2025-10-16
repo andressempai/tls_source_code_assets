@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="2f617102-5d92-9c04-3dbd-164d7d2ec768">
+ <Files>
+  <File path="path_alpha.dds"/>
+  <File path="path_alpha.dds.1"/>
+  <File path="path_alpha.dds.2"/>
+  <File path="path_alpha.dds.3"/>
+  <File path="path_alpha.dds.4"/>
+  <File path="path_alpha.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

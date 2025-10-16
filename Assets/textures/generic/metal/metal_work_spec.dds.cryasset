@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="037e0a0d-05d0-4126-4890-eaaf8c54a821">
+ <Files>
+  <File path="metal_work_spec.dds"/>
+  <File path="metal_work_spec.dds.1"/>
+  <File path="metal_work_spec.dds.2"/>
+  <File path="metal_work_spec.dds.3"/>
+  <File path="metal_work_spec.dds.4"/>
+  <File path="metal_work_spec.dds.5"/>
+  <File path="metal_work_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

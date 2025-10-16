@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="d50ffbef-1328-f5d1-853b-97076279a823">
+ <Files>
+  <File path="burned_ash_tile_displ.dds"/>
+  <File path="burned_ash_tile_displ.dds.1"/>
+  <File path="burned_ash_tile_displ.dds.2"/>
+  <File path="burned_ash_tile_displ.dds.3"/>
+  <File path="burned_ash_tile_displ.dds.4"/>
+  <File path="burned_ash_tile_displ.dds.5"/>
+  <File path="burned_ash_tile_displ.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="f33b90af-ea7c-cc75-c2ec-cba955a5ba9d">
+ <Files>
+  <File path="warehouse_b_corrugated_a_spec.dds"/>
+  <File path="warehouse_b_corrugated_a_spec.dds.1"/>
+  <File path="warehouse_b_corrugated_a_spec.dds.2"/>
+  <File path="warehouse_b_corrugated_a_spec.dds.3"/>
+  <File path="warehouse_b_corrugated_a_spec.dds.4"/>
+  <File path="warehouse_b_corrugated_a_spec.dds.5"/>
+  <File path="warehouse_b_corrugated_a_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="8a05e2fc-5b84-b8df-a02d-bb8e08b804fa">
+ <Files>
+  <File path="floor_stone_paver_a_mask.dds"/>
+  <File path="floor_stone_paver_a_mask.dds.1"/>
+  <File path="floor_stone_paver_a_mask.dds.2"/>
+  <File path="floor_stone_paver_a_mask.dds.3"/>
+  <File path="floor_stone_paver_a_mask.dds.4"/>
+  <File path="floor_stone_paver_a_mask.dds.5"/>
+  <File path="floor_stone_paver_a_mask.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

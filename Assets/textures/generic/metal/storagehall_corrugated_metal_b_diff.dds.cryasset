@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="6c9877be-501c-fa9e-4bbe-d4282fa77da5">
+ <Files>
+  <File path="storagehall_corrugated_metal_b_diff.dds"/>
+  <File path="storagehall_corrugated_metal_b_diff.dds.1"/>
+  <File path="storagehall_corrugated_metal_b_diff.dds.2"/>
+  <File path="storagehall_corrugated_metal_b_diff.dds.3"/>
+  <File path="storagehall_corrugated_metal_b_diff.dds.4"/>
+  <File path="storagehall_corrugated_metal_b_diff.dds.5"/>
+  <File path="storagehall_corrugated_metal_b_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

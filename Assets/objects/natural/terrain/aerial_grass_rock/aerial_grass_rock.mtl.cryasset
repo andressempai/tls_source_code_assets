@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Material" guid="91f62039-88c0-dcec-a70c-0e0f70e98572" timestamp="1742846286">
+	<Files>
+		<File path="aerial_grass_rock.mtl"/>
+	</Files>
+	<Details>
+		<Detail name="subMaterialCount">0</Detail>
+		<Detail name="textureCount">3</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">./textures/aerial_grass_rock_albedo.dds</Path>
+		<Path usageCount="1">./textures/aerial_grass_rock_ddna.dds</Path>
+		<Path usageCount="1">./textures/aerial_grass_rock_displ.dds</Path>
+	</Dependencies>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="20c9d11c-d4bb-3cca-395a-2580959d1fe2">
+ <Files>
+  <File path="concrete_wall02_diff.dds"/>
+  <File path="concrete_wall02_diff.dds.1"/>
+  <File path="concrete_wall02_diff.dds.2"/>
+  <File path="concrete_wall02_diff.dds.3"/>
+  <File path="concrete_wall02_diff.dds.4"/>
+  <File path="concrete_wall02_diff.dds.5"/>
+  <File path="concrete_wall02_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

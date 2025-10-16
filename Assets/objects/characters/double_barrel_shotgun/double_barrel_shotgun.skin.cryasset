@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="SkinnedMesh" guid="3f624efe-fbf6-9a6d-713e-ea7e7882584d">
+	<Files>
+		<File path="double_barrel_shotgun.skin"/>
+	</Files>
+	<Details>
+		<Detail name="materialCount">2</Detail>
+		<Detail name="triangleCount">11868</Detail>
+		<Detail name="vertexCount">8603</Detail>
+		<Detail name="16BitPrecision">false</Detail>
+		<Detail name="bonesCount">7</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">objects/characters/double_barrel_shotgun/double_barrel_shotgun.mtl</Path>
+	</Dependencies>
+</AssetMetadata>

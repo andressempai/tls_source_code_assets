@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="93e11da9-b993-ef0a-4f1c-696941a2d8ba">
+ <Files>
+  <File path="floor_grate_diff.dds"/>
+  <File path="floor_grate_diff.dds.1"/>
+  <File path="floor_grate_diff.dds.2"/>
+  <File path="floor_grate_diff.dds.3"/>
+  <File path="floor_grate_diff.dds.4"/>
+  <File path="floor_grate_diff.dds.5"/>
+  <File path="floor_grate_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

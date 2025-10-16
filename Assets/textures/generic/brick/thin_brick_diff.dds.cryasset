@@ -1,0 +1,17 @@
+<AssetMetadata version="0" type="Texture" guid="b765d5e3-e4f5-5cfc-a748-7b266cf232fb">
+ <Files>
+  <File path="thin_brick_diff.dds"/>
+  <File path="thin_brick_diff.dds.1"/>
+  <File path="thin_brick_diff.dds.2"/>
+  <File path="thin_brick_diff.dds.3"/>
+  <File path="thin_brick_diff.dds.4"/>
+  <File path="thin_brick_diff.dds.5"/>
+  <File path="thin_brick_diff.dds.6"/>
+  <File path="thin_brick_diff.dds.7"/>
+ </Files>
+ <Details>
+  <Detail name="width">2048</Detail>
+  <Detail name="height">2048</Detail>
+  <Detail name="mipCount">10</Detail>
+ </Details>
+</AssetMetadata>

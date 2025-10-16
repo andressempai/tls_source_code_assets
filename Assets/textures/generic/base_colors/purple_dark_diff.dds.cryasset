@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="f0cdbfb7-5109-3048-a77f-36b3f248c1b3">
+ <Files>
+  <File path="purple_dark_diff.dds"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

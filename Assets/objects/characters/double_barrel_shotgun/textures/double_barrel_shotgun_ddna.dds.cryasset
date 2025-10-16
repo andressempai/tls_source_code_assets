@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="c2000c41-1dd8-667d-9171-76499cdf47a7">
+	<Files>
+		<File path="double_barrel_shotgun_ddna.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">2048</Detail>
+		<Detail name="mipCount">10</Detail>
+	</Details>
+</AssetMetadata>

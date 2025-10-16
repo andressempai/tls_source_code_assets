@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="SkinnedMesh" guid="80fd61d8-b520-822c-09c9-c3f08a7d747b">
+	<Files>
+		<File path="male_arms.skin"/>
+	</Files>
+	<Details>
+		<Detail name="materialCount">3</Detail>
+		<Detail name="triangleCount">12120</Detail>
+		<Detail name="vertexCount">6598</Detail>
+		<Detail name="16BitPrecision">false</Detail>
+		<Detail name="bonesCount">50</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">objects/characters/male_arms/male_arms.mtl</Path>
+	</Dependencies>
+</AssetMetadata>

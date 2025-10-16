@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="1d1ccddf-5b4f-51c2-b8c8-80cce736135e">
+ <Files>
+  <File path="scales_ddn.dds"/>
+  <File path="scales_ddn.dds.1"/>
+  <File path="scales_ddn.dds.2"/>
+  <File path="scales_ddn.dds.3"/>
+  <File path="scales_ddn.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

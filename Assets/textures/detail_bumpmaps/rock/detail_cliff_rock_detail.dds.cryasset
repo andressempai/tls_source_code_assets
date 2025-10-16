@@ -1,0 +1,14 @@
+<AssetMetadata version="0" type="Texture" guid="73604141-d2d8-f11b-91d1-b9a39686fc98">
+ <Files>
+  <File path="detail_cliff_rock_detail.dds"/>
+  <File path="detail_cliff_rock_detail.dds.1"/>
+  <File path="detail_cliff_rock_detail.dds.2"/>
+  <File path="detail_cliff_rock_detail.dds.3"/>
+  <File path="detail_cliff_rock_detail.dds.4"/>
+ </Files>
+ <Details>
+  <Detail name="width">256</Detail>
+  <Detail name="height">256</Detail>
+  <Detail name="mipCount">7</Detail>
+ </Details>
+</AssetMetadata>

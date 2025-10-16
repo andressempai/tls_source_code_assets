@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="66eb8ddf-3e46-ea03-864f-0c0dff5cd51f">
+ <Files>
+  <File path="drain_pipe_spec.dds"/>
+  <File path="drain_pipe_spec.dds.1"/>
+  <File path="drain_pipe_spec.dds.2"/>
+  <File path="drain_pipe_spec.dds.3"/>
+  <File path="drain_pipe_spec.dds.4"/>
+  <File path="drain_pipe_spec.dds.5"/>
+  <File path="drain_pipe_spec.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

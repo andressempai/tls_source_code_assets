@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="SkinnedMesh" guid="3bd32f92-ebb7-587b-5d8d-90adf6adf97e">
+	<Files>
+		<File path="pistol.skin"/>
+	</Files>
+	<Details>
+		<Detail name="materialCount">2</Detail>
+		<Detail name="triangleCount">8850</Detail>
+		<Detail name="vertexCount">7138</Detail>
+		<Detail name="16BitPrecision">false</Detail>
+		<Detail name="bonesCount">5</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">objects/characters/pistol/pistol.mtl</Path>
+	</Dependencies>
+</AssetMetadata>

@@ -1,0 +1,7 @@
+<anim_event_list>
+	<animation name="objects/characters/pistol/animations/pistol_fire.caf">
+		<event name="audio_trigger" time="0.0049999999" endTime="0.012" parameter="pistol_fire" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="effect" time="0.016666666" endTime="0.016666666" parameter="objects/effects/muzzle_flash/muzzle_flash.pfx" bone="" offset="-2.8421709e-14,0.26462513,0.078986213" dir="0,0,0" model=""/>
+		<event name="end_shoot" time="0.44999999" endTime="0.44999999" parameter="" bone="" offset="-2.8421709e-14,0.26462513,0.078986213" dir="0,0,0" model=""/>
+	</animation>
+</anim_event_list>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="d4c92c2d-c28b-e091-3601-7cbbdf8c262d">
+ <Files>
+  <File path="bumps_displ.dds"/>
+  <File path="bumps_displ.dds.1"/>
+  <File path="bumps_displ.dds.2"/>
+  <File path="bumps_displ.dds.3"/>
+  <File path="bumps_displ.dds.4"/>
+  <File path="bumps_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

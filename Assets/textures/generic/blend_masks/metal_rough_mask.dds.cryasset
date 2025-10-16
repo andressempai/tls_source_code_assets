@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="7f39f37b-14ca-64a2-bcd4-12d3964dc0bc">
+ <Files>
+  <File path="metal_rough_mask.dds"/>
+  <File path="metal_rough_mask.dds.1"/>
+  <File path="metal_rough_mask.dds.2"/>
+  <File path="metal_rough_mask.dds.3"/>
+  <File path="metal_rough_mask.dds.4"/>
+  <File path="metal_rough_mask.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

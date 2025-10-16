@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="c12e0093-6597-f172-ee16-f908586a6b57">
+ <Files>
+  <File path="barrel_wood_diff.dds"/>
+  <File path="barrel_wood_diff.dds.1"/>
+  <File path="barrel_wood_diff.dds.2"/>
+  <File path="barrel_wood_diff.dds.3"/>
+  <File path="barrel_wood_diff.dds.4"/>
+  <File path="barrel_wood_diff.dds.5"/>
+  <File path="barrel_wood_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

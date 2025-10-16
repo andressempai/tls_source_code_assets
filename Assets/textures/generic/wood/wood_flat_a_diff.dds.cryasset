@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="d28b1076-354a-688f-be53-2d97ebdb6c38">
+ <Files>
+  <File path="wood_flat_a_diff.dds"/>
+  <File path="wood_flat_a_diff.dds.1"/>
+  <File path="wood_flat_a_diff.dds.2"/>
+  <File path="wood_flat_a_diff.dds.3"/>
+  <File path="wood_flat_a_diff.dds.4"/>
+  <File path="wood_flat_a_diff.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

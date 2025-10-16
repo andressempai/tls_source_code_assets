@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="d3d1086e-7846-b428-320b-59bfc1e4ceda">
+ <Files>
+  <File path="mud_rough_detail.dds"/>
+  <File path="mud_rough_detail.dds.1"/>
+  <File path="mud_rough_detail.dds.2"/>
+  <File path="mud_rough_detail.dds.3"/>
+  <File path="mud_rough_detail.dds.4"/>
+  <File path="mud_rough_detail.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

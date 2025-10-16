@@ -1,0 +1,33 @@
+<UIElements name="the_lone_survivor">
+	<UIElement name="configuration_menu" mouseevents="1" keyevents="1" cursor="1">
+		<GFx file="configuration_menu.gfx" layer="1">
+			<Constraints>
+				<Align mode="fullscreen" valign="center" halign="center" width="1920" height="1080" scale="1"/>
+			</Constraints>
+		</GFx>
+		
+		<functions>
+			<function name="initialize_configuration_menu_attributes_and_info" funcname="initialize_configuration_menu_attributes_and_info">
+				<param name="index" type="int" desc="Init the Resolution Index"/>
+				<param name="width" type="int" desc="Init the Resolution Width"/>
+				<param name="height" type="int" desc="Init the Resolution Height"/>
+				<param name="field_of_view" type="int" desc="Init the Field of View"/>
+				<param name="sensitivity" type="float" desc="Init the Mouse Sensitivity"/>
+			</function>
+		</functions>
+		
+		<events>
+			<event name="on_exit_configuration" fscommand="ExitConfiguration" desc="Exit the Configuration Menu"/>
+			<event name="on_apply_changes" fscommand="ApplyChanges" desc="Apply the Changes into the Game"/>
+			<event name="on_reset_changes" fscommand="ResetChanges" desc="Reset the Changes into the Game"/>
+		</events>
+		
+		<variables>
+			<variable name="resolution_index" varname="resolution_index" type="int"/>
+			<variable name="resolution_width" varname="resolution_width" type="int"/>
+			<variable name="resolution_height" varname="resolution_height" type="int"/>
+			<variable name="field_of_view" varname="field_of_view" type="int"/>
+			<variable name="sensitivity" varname="mouse_sensitivity" type="float"/>
+		</variables>
+	</UIElement>
+</UIElements>

@@ -1,0 +1,10 @@
+<TagDefinition version="2">
+	<Tags>
+		<Tag name="Pistol"/>
+		<Tag name="shotgun"/>
+		<Tag name="RifleM4"/>
+		<Tag name="DoubleBarrelShotgun"/>
+		<Tag name="GrenadeLauncher"/>
+		<Tag name="RocketLauncher"/>
+	</Tags>
+</TagDefinition>

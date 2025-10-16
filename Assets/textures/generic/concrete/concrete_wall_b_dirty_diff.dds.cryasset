@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="be22eabf-0bf0-d791-e127-2d634255997e">
+ <Files>
+  <File path="concrete_wall_b_dirty_diff.dds"/>
+  <File path="concrete_wall_b_dirty_diff.dds.1"/>
+  <File path="concrete_wall_b_dirty_diff.dds.2"/>
+  <File path="concrete_wall_b_dirty_diff.dds.3"/>
+  <File path="concrete_wall_b_dirty_diff.dds.4"/>
+  <File path="concrete_wall_b_dirty_diff.dds.5"/>
+  <File path="concrete_wall_b_dirty_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

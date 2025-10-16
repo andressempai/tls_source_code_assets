@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="ed3e5f23-bb6f-6138-55a9-62a7dbe0408f">
+ <Files>
+  <File path="aqua_diff.dds"/>
+ </Files>
+ <Details>
+  <Detail name="width">4</Detail>
+  <Detail name="height">4</Detail>
+  <Detail name="mipCount">1</Detail>
+ </Details>
+</AssetMetadata>

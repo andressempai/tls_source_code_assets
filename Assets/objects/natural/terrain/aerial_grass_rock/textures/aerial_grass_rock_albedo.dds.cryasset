@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="59c88dfb-448e-ec09-2db4-86980c658f56">
+	<Files>
+		<File path="aerial_grass_rock_albedo.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">2048</Detail>
+		<Detail name="mipCount">10</Detail>
+	</Details>
+</AssetMetadata>

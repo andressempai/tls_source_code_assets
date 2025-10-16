@@ -1,0 +1,13 @@
+<AudioSystemData name="enemy_spawn" version="5" triggers="1">
+	<ImplData events="1"/>
+	<Triggers>
+		<Trigger name="enemy_spawn">
+			<Event name="enemy_spawn.ogg" path="enemy_spawn" type="start" volume="-7" enable_dist_attenuation="true" attenuation_dist_min="0" attenuation_dist_max="30" loop_count="1"/>
+		</Trigger>
+	</Triggers>
+	<EditorData>
+		<Library/>
+		<Folders/>
+		<Controls/>
+	</EditorData>
+</AudioSystemData>

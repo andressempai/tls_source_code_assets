@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="65371078-7ddb-f77a-988a-cbff27bff917">
+ <Files>
+  <File path="metal_wrought_iron_diff.dds"/>
+  <File path="metal_wrought_iron_diff.dds.1"/>
+  <File path="metal_wrought_iron_diff.dds.2"/>
+  <File path="metal_wrought_iron_diff.dds.3"/>
+  <File path="metal_wrought_iron_diff.dds.4"/>
+  <File path="metal_wrought_iron_diff.dds.5"/>
+  <File path="metal_wrought_iron_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

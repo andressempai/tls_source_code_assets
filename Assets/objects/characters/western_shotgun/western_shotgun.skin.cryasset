@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="SkinnedMesh" guid="1bd5cf29-f9c9-71b5-f0af-eb22728c7af9">
+	<Files>
+		<File path="western_shotgun.skin"/>
+	</Files>
+	<Details>
+		<Detail name="materialCount">3</Detail>
+		<Detail name="triangleCount">11647</Detail>
+		<Detail name="vertexCount">10900</Detail>
+		<Detail name="16BitPrecision">false</Detail>
+		<Detail name="bonesCount">6</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">objects/characters/western_shotgun/western_shotgun.mtl</Path>
+	</Dependencies>
+</AssetMetadata>

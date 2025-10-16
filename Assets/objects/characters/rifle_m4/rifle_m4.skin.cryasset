@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="SkinnedMesh" guid="bcc16b27-adb4-7bc7-389c-a9fa3e9a4017">
+	<Files>
+		<File path="rifle_m4.skin"/>
+	</Files>
+	<Details>
+		<Detail name="materialCount">2</Detail>
+		<Detail name="triangleCount">23509</Detail>
+		<Detail name="vertexCount">22291</Detail>
+		<Detail name="16BitPrecision">false</Detail>
+		<Detail name="bonesCount">4</Detail>
+	</Details>
+	<Dependencies>
+		<Path usageCount="1">objects/characters/rifle_m4/rifle_m4.mtl</Path>
+	</Dependencies>
+</AssetMetadata>

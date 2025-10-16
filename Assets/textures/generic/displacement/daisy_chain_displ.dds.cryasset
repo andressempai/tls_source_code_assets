@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="aa5acaec-7578-01f3-b5ef-424e36a815bd">
+ <Files>
+  <File path="daisy_chain_displ.dds"/>
+  <File path="daisy_chain_displ.dds.1"/>
+  <File path="daisy_chain_displ.dds.2"/>
+  <File path="daisy_chain_displ.dds.3"/>
+  <File path="daisy_chain_displ.dds.4"/>
+  <File path="daisy_chain_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

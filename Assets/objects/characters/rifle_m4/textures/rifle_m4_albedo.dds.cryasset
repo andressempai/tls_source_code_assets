@@ -1,0 +1,10 @@
+<AssetMetadata version="0" type="Texture" guid="804e6eb2-ce68-385b-09c2-eca298d84a44">
+	<Files>
+		<File path="rifle_m4_albedo.dds"/>
+	</Files>
+	<Details>
+		<Detail name="width">2048</Detail>
+		<Detail name="height">2048</Detail>
+		<Detail name="mipCount">10</Detail>
+	</Details>
+</AssetMetadata>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="a754ceed-8c51-b700-c375-ee093cdcb95c">
+ <Files>
+  <File path="wood_planks_lrg_b_red_mask.dds"/>
+  <File path="wood_planks_lrg_b_red_mask.dds.1"/>
+  <File path="wood_planks_lrg_b_red_mask.dds.2"/>
+  <File path="wood_planks_lrg_b_red_mask.dds.3"/>
+  <File path="wood_planks_lrg_b_red_mask.dds.4"/>
+  <File path="wood_planks_lrg_b_red_mask.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

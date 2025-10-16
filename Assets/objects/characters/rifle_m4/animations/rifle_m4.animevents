@@ -1,0 +1,6 @@
+<anim_event_list>
+	<animation name="objects/characters/rifle_m4/animations/rifle_m4_fire.caf">
+		<event name="audio_trigger" time="0.024999999" endTime="0.024999999" parameter="rifle_m4_fire" bone="" offset="0,0,0" dir="0,0,0" model=""/>
+		<event name="effect" time="0.0385" endTime="0.0385" parameter="objects/effects/muzzle_flash/muzzle_flash.pfx" bone="" offset="0,0.625,0.090000004" dir="0,0,0" model=""/>
+	</animation>
+</anim_event_list>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="994765ba-5878-6aa2-9c8b-c95b159a1874">
+ <Files>
+  <File path="reflect_water_displ.dds"/>
+  <File path="reflect_water_displ.dds.1"/>
+  <File path="reflect_water_displ.dds.2"/>
+  <File path="reflect_water_displ.dds.3"/>
+  <File path="reflect_water_displ.dds.4"/>
+  <File path="reflect_water_displ.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

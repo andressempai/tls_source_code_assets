@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="23528ec7-6603-6bae-d6f8-3bc4ca1a44b7">
+ <Files>
+  <File path="wood_planks_lrg_a_bare_mask.dds"/>
+  <File path="wood_planks_lrg_a_bare_mask.dds.1"/>
+  <File path="wood_planks_lrg_a_bare_mask.dds.2"/>
+  <File path="wood_planks_lrg_a_bare_mask.dds.3"/>
+  <File path="wood_planks_lrg_a_bare_mask.dds.4"/>
+  <File path="wood_planks_lrg_a_bare_mask.dds.5"/>
+  <File path="wood_planks_lrg_a_bare_mask.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="93bd7e5d-7703-29eb-b6bf-6f492e36e801">
+ <Files>
+  <File path="dots_random_ddn.dds"/>
+  <File path="dots_random_ddn.dds.1"/>
+  <File path="dots_random_ddn.dds.2"/>
+  <File path="dots_random_ddn.dds.3"/>
+  <File path="dots_random_ddn.dds.4"/>
+  <File path="dots_random_ddn.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

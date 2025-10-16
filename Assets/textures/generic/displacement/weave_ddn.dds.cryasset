@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="db587749-476d-9f2c-798f-46a1478914ab">
+ <Files>
+  <File path="weave_ddn.dds"/>
+  <File path="weave_ddn.dds.1"/>
+  <File path="weave_ddn.dds.2"/>
+  <File path="weave_ddn.dds.3"/>
+  <File path="weave_ddn.dds.4"/>
+  <File path="weave_ddn.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

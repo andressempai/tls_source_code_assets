@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="1728e7b4-fcc1-a581-f4f2-f710348cde98">
+ <Files>
+  <File path="metal_grill_moss_spec.dds"/>
+  <File path="metal_grill_moss_spec.dds.1"/>
+  <File path="metal_grill_moss_spec.dds.2"/>
+  <File path="metal_grill_moss_spec.dds.3"/>
+  <File path="metal_grill_moss_spec.dds.4"/>
+  <File path="metal_grill_moss_spec.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

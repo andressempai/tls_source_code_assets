@@ -1,0 +1,15 @@
+<AssetMetadata version="0" type="Texture" guid="22c38580-116a-2b38-4fda-a5bdbd59476c">
+ <Files>
+  <File path="checker_emboss_ddn.dds"/>
+  <File path="checker_emboss_ddn.dds.1"/>
+  <File path="checker_emboss_ddn.dds.2"/>
+  <File path="checker_emboss_ddn.dds.3"/>
+  <File path="checker_emboss_ddn.dds.4"/>
+  <File path="checker_emboss_ddn.dds.5"/>
+ </Files>
+ <Details>
+  <Detail name="width">512</Detail>
+  <Detail name="height">512</Detail>
+  <Detail name="mipCount">8</Detail>
+ </Details>
+</AssetMetadata>

@@ -1,0 +1,16 @@
+<AssetMetadata version="0" type="Texture" guid="7813ec7f-e9f0-40ba-e23f-5a12889ed64f">
+ <Files>
+  <File path="floor_tiles_red_b_diff.dds"/>
+  <File path="floor_tiles_red_b_diff.dds.1"/>
+  <File path="floor_tiles_red_b_diff.dds.2"/>
+  <File path="floor_tiles_red_b_diff.dds.3"/>
+  <File path="floor_tiles_red_b_diff.dds.4"/>
+  <File path="floor_tiles_red_b_diff.dds.5"/>
+  <File path="floor_tiles_red_b_diff.dds.6"/>
+ </Files>
+ <Details>
+  <Detail name="width">1024</Detail>
+  <Detail name="height">1024</Detail>
+  <Detail name="mipCount">9</Detail>
+ </Details>
+</AssetMetadata>
